@@ -45,6 +45,6 @@ int main() {
     runSimulation(playerFloor, playerRoom, energy, time, score,
                   inventory, inventoryCount, objectives, emergencyTripsLeft,
                   horizontalConn, roomEntities, entityCounts);
-
-    return 0;
+   
+                  return 0;
 }
