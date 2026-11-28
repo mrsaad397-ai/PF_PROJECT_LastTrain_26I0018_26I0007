@@ -64,7 +64,7 @@ bool saveGameStateToFile(const char *filename,
         {
             if (entityCounts[f][r] == 0)
                 continue;
-            write << "ROOM:" << (f+1) << " " << (r+1) << " ";
+            write << "ROOM:" << (f + 1) << " " << (r + 1) << " ";
             for (int e = 0; e < entityCounts[f][r]; e++)
                 write << roomEntities[f][r][e] << " ";
             write << endl;
@@ -106,33 +106,33 @@ bool loadGameStateFromFile(const char *filename,
         char *value = line + colon + 1;
         trimWhitespace(key);
         trimWhitespace(value);
-        if (stringEquals(key,"PLAYER_FLOOR"))
+        if (stringEquals(key, "PLAYER_FLOOR"))
             playerFloor = parse_int(value);
-        else if (stringEquals(key,"PLAYER_ROOM"))
+        else if (stringEquals(key, "PLAYER_ROOM"))
             playerRoom = parse_int(value);
-        else if (stringEquals(key,"ENERGY"))
+        else if (stringEquals(key, "ENERGY"))
             energy = parse_int(value);
-        else if (stringEquals(key,"TIME"))
+        else if (stringEquals(key, "TIME"))
             time = parse_int(value);
-        else if (stringEquals(key,"SCORE"))
+        else if (stringEquals(key, "SCORE"))
             score = parse_int(value);
-        else if (stringEquals(key,"EMERGENCY_TRIPS_LEFT"))
+        else if (stringEquals(key, "EMERGENCY_TRIPS_LEFT"))
             emergencyTripsLeft = parse_int(value);
-        else if (stringEquals(key,"INVENTORY"))
+        else if (stringEquals(key, "INVENTORY"))
         {
             inventoryCount = 0;
-            if (!stringEquals(value,"NONE"))
+            if (!stringEquals(value, "NONE"))
             {
                 for (int i = 0; value[i] != '\0'; i++)
                     inventory[inventoryCount++] = value[i];
             }
         }
-        else if (stringEquals(key,"OBJECTIVES"))
+        else if (stringEquals(key, "OBJECTIVES"))
         {
             for (int i = 0; i < NUM_OBJECTIVES; i++)
                 objectives[i] = (value[i] == '1');
         }
-        else if (stringEquals(key,"ROOM"))
+        else if (stringEquals(key, "ROOM"))
         {
             // the value looks is 3 2 4* floor, room, then the symbols in that room
             int position = 0;
@@ -149,8 +149,8 @@ bool loadGameStateFromFile(const char *filename,
             }
             while (value[position] == ' ')
                 position++;
-            int f = nums[0]-1;
-            int r = nums[1]-1;
+            int f = nums[0] - 1;
+            int r = nums[1] - 1;
             while (value[position] != '\0')
             {
                 roomEntities[f][r][entityCounts[f][r]] = value[position];
@@ -168,7 +168,7 @@ void writeGameSummaryReport(const char *filename,
 {
     ofstream write(filename);
     int completed = 0;
-    for (int i=0; i <=OBJ_TRAIN_PREPARED; i++)
+    for (int i = 0; i <= OBJ_TRAIN_PREPARED; i++)
     {
         if (objectives[i])
             completed++;
