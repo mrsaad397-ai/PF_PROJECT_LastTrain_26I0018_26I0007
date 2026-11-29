@@ -349,7 +349,7 @@ void runSimulation(int& playerFloor, int& playerRoom, int& energy, int& time, in
     renderDashboard(playerFloor, playerRoom, energy, time, score, inventory, inventoryCount, emergencyTripsLeft);
     renderRoomDetails(playerFloor, playerRoom, roomEntities, entityCounts[playerFloor - 1][playerRoom - 1]);
 
-    while(!checkEndConditions(energy, time, objectives)){
+    while(!checkEndConditions(energy, time, objectives) && !leaveRequest){
         if (!cin.getline(line, MAX_LINE_LEN)){
             cout<<"End of input reached - ending session."<<endl;
             leaveRequest=true;
