@@ -1,0 +1,30 @@
+===========================================
+THE LAST TRAIN - FINAL SESSION REPORT
+===========================================
+Outcome :DEFEAT / MISSION INCOMPLETE
+Final Score:0/520
+Remaining Energy:100/100
+Remaining Time:50/50
+Reason:Session ended before the train was prepared and objectives are achieved
+
+Objective Checklist
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[ ] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked (code 427)
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed at Control Panel
+[ ] Lift Pass collected
+[ ] Lift 2 operational
+[ ] Passenger rescued
+[ ] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared & boarded
+
+Review
+Objectives completed:0/14
+Mission won flag:NO
+Mission failed flag:NO
+Report finished

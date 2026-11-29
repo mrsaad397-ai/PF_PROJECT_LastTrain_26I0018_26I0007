@@ -2,6 +2,7 @@
 #include <iostream>
 #include <cstring>
 #include <cctype>
+#include <cstdlib>
 // Primitive helper utilities, clamping, and screen control
 using namespace std;
 static bool blank(char c)
@@ -66,3 +67,7 @@ void printHeader(const char *title) // print header around the title
         cout << "=";
     cout << endl;
 } // Primitive helper utilities, clamping, and screen control
+void clearScreen() {
+    // For Windows
+    system("cls"); 
+}

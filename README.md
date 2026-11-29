@@ -10,7 +10,6 @@ This project strictly follows primitive procedural programming concepts:
 - `data/`: Building map (`building.txt`) and configuration (`initial-state.txt`).
 - `out/`: Runtime save states (`savegame.txt`) and session summary reports (`game_summary.txt`).
 - `docs/`: Blueprint diagrams (`Project_Diagram.jpg`) and documentation.
-
 ## Build Instructions (g++ C++17)
 ```bash
 g++ -std=c++17 -Wall -Wextra -Iinclude src/core/*.cpp -o last_train

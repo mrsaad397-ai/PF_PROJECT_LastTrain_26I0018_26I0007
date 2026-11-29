@@ -88,7 +88,7 @@ void renderRoomDetails(int floor, int room, const char roomEntities[NUM_FLOORS][
     if (shown == 0)
         cout << "nothing here." << endl;
     if (hidden > 0)
-        cout << "(something here might reveal more if you INSPECT.)" << endl;
+        cout << "(something here might reveal more if you inspect.)" << endl;
 }
 
 void renderAsciiBuilding(int playerFloor, int playerRoom)
@@ -99,18 +99,18 @@ void renderAsciiBuilding(int playerFloor, int playerRoom)
     cout << "BUILDING MAP (ME =())" << endl; // mine position
     for (int f = NUM_FLOORS; f >= 1; f--)
     {
-        cout << " F" << f << " ";
+        cout << " Floor" << f << " ";
         for (int r = 1; r <= ROOMS_PER_FLOOR; r++)
         {
             bool location = (f == playerFloor && r == playerRoom);
 
             if (location == true)
             {
-                cout << "(F" << f << "R" << r << ")";
+                cout << "(Floor" << f << "Room" << r << ")";
             }
             else
             {
-                cout << "F" << f << "R" << r << " ";
+                cout << "Floor" << f << "Room" << r << " ";
             }
             if (r < ROOMS_PER_FLOOR)
                 cout << connector[f - 1][r - 1]<<" "; // for connectors between rooms
