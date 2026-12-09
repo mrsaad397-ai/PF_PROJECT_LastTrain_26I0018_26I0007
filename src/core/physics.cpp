@@ -39,14 +39,14 @@ bool isDirectlyConnected(int fromFloor, int fromRoom, int toFloor, int toRoom,
     // Checking Lift 1 connections
 if ((fromFloor==1 || fromFloor==2) && (toFloor==1 || toFloor==2)){
     if ((fromRoom==2 || fromRoom==3) && (toRoom==2 || toRoom== 3)){
-        outConnType=1;
+        outConnType='1';
         return true;
     }}
 
     // Checking Lift 2 connections
     if(fromRoom==4 && toRoom==4){
         if((fromFloor==2 || fromFloor==4 || fromFloor==5) &&(toFloor==2 || toFloor==4 || toFloor==5)){
-            outConnType=2;
+            outConnType='2';
             return true;}}
     return false;}
 

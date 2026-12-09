@@ -74,7 +74,8 @@ bool handleInspectCommand(int currentFloor, int currentRoom,int& energy, int& ti
     
     applyResourceDelta(energy,time,COST_INSPECT_ENERGY,COST_INSPECT_TIME);                      //enrgy and time is again reduced after inspection
 
-    for (int i=0; i<entityCount; i++){
+      int i=0 ;
+      while(i<entityCount){
         char sym=roomEntities[currentFloor-1][currentRoom-1][i];                                //this loop checks store entity if any in room
         int clueIndex=-1;                                                   //we intialize it using -1 because 0 is index and we dont want any garage value here
         if(sym==ENT_CLUE_4)
@@ -95,6 +96,7 @@ bool handleInspectCommand(int currentFloor, int currentRoom,int& energy, int& ti
         else{
             cout<<"Found: "<<sym<<endl;                  
         }
+        i++;
     }
     if(entityCount==0) 
     cout <<"Nothing is founded in room."<<endl;
@@ -357,7 +359,6 @@ void runSimulation(int& playerFloor, int& playerRoom, int& energy, int& time, in
         trimWhitespace(line);
         if (line[0]=='\0')
         continue;
-
         steps++;
         cout <<steps<<" "<<line<<endl;
         const char* p = line;
